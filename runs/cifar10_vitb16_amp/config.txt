@@ -1,0 +1,17 @@
+Model: ViT-B/16
+Framework: PyTorch / TorchVision
+Pretrained weights: IMAGENET1K_V1
+Dataset: CIFAR-10
+Train samples: 45000
+Validation samples: 5000
+Test samples: 10000
+Input size: 224x224
+Epochs: 10
+Batch size: 64
+Learning rate: 3e-5
+Optimizer: AdamW
+Weight decay: 0.01
+Seed: 42
+AMP: True
+Fine-tuning: Full fine-tuning
+GPU: NVIDIA GeForce RTX 4090

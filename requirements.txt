@@ -1,0 +1,5 @@
+# 根据保留脚本的导入整理；原实验未保存准确依赖版本。
+# torch 必须支持脚本使用的 torch.amp API，请搭配兼容的 torchvision。
+torch
+torchvision
+matplotlib

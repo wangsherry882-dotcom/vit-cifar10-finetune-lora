@@ -1,0 +1,14 @@
+# 数据集、模型和缓存
+/data/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.vscode/
+*.log
+# runs/ 中的正式 CSV、TXT、图片是报告依据，需要保留。

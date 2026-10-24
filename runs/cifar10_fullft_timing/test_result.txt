@@ -1,0 +1,5 @@
+Best Validation Accuracy: 97.48%
+Test Loss: 0.1172
+Test Accuracy: 96.83%
+Training Time: 756.66 s
+Peak GPU Memory: 5448.64 MB

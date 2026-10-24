@@ -1,0 +1,84 @@
+[
+  {
+    "source": "10.20前/train_cifar10.py",
+    "destination": "train_cifar10.py",
+    "sha256": "030c5d04c30a2c191240be48b8a2c89bb2dda2856ea2abcf1deef584fe0403f2",
+    "note": "复制后仅将硬编码数据路径改为相对目录 data；原文件未修改。"
+  },
+  {
+    "source": "10.20前/train_cifar10_lora.py",
+    "destination": "train_cifar10_lora.py",
+    "sha256": "e66829d9541d9113cc2da266b06adb323d5a203392c9790e20ff4da000d3a3bd",
+    "note": "复制后仅将硬编码数据路径改为相对目录 data；原文件未修改。"
+  },
+  {
+    "source": "10.20前/plot_curves.py",
+    "destination": "plot_curves.py",
+    "sha256": "61c5aed6b8fd901aaaf7c722a3f496d34ae8d0569dcbbf1fe7359e3e64871f3e"
+  },
+  {
+    "source": "runs/cifar10_vitb16_amp/accuracy_curve.png",
+    "destination": "runs/cifar10_vitb16_amp/accuracy_curve.png",
+    "sha256": "b8f43f0acce24fb13b81a11295d2c9506151e684c087743b5f54a86a7af6425f"
+  },
+  {
+    "source": "runs/cifar10_vitb16_amp/config.txt",
+    "destination": "runs/cifar10_vitb16_amp/config.txt",
+    "sha256": "785ca46163e19fb34714b1a7da70b0a2146d6bbec2854a9ff309b378e3526001"
+  },
+  {
+    "source": "runs/cifar10_vitb16_amp/loss_curve.png",
+    "destination": "runs/cifar10_vitb16_amp/loss_curve.png",
+    "sha256": "c97c0216f941aa792a54db7664de4c9702ee4b11ab0d2b6c26ad277ef4c9a722"
+  },
+  {
+    "source": "runs/cifar10_vitb16_amp/test_result.txt",
+    "destination": "runs/cifar10_vitb16_amp/test_result.txt",
+    "sha256": "49cfe3abcbeb3b946666db3e521821a9cf964e3edb28c90e2874d7cf7de502c0"
+  },
+  {
+    "source": "runs/cifar10_vitb16_amp/training_log.csv",
+    "destination": "runs/cifar10_vitb16_amp/training_log.csv",
+    "sha256": "04094a70cd82043380e6962b260f0c98d586ed4357ad15548945cedff7fb1c72"
+  },
+  {
+    "source": "runs/cifar10_fullft_timing/test_result.txt",
+    "destination": "runs/cifar10_fullft_timing/test_result.txt",
+    "sha256": "117ebc5c347f6e50edcc1b4270b17d3ee9ae5319ab4c2dfea126163d2683ea4a"
+  },
+  {
+    "source": "runs/cifar10_fullft_timing/training_log.csv",
+    "destination": "runs/cifar10_fullft_timing/training_log.csv",
+    "sha256": "22f97c00e5b6c7495d7abf8c2c5dfb97988513c96573cd58228700fc4e16787b"
+  },
+  {
+    "source": "runs/cifar10_lora_r8/test_result.txt",
+    "destination": "runs/cifar10_lora_r8/test_result.txt",
+    "sha256": "e40e5e19e51f47e069d102a64846b807905c13fa9cb2f8ab7deefed29b3997f2"
+  },
+  {
+    "source": "runs/cifar10_lora_r8/training_log.csv",
+    "destination": "runs/cifar10_lora_r8/training_log.csv",
+    "sha256": "b42626e4b8f2d0e9d64d396f09d953712a29bb12c25404e1869caa7703ecd58b"
+  },
+  {
+    "source": "runs/cifar10_lora_r8_lr1e4/test_result.txt",
+    "destination": "runs/cifar10_lora_r8_lr1e4/test_result.txt",
+    "sha256": "3bebe0a35a7c332faf831a7f4de16e7b827af1549b0e5f560a0dbb54cb0bd19c"
+  },
+  {
+    "source": "runs/cifar10_lora_r8_lr1e4/training_log.csv",
+    "destination": "runs/cifar10_lora_r8_lr1e4/training_log.csv",
+    "sha256": "4b5dfa3c9b27a3f1e67700ac471f1e1d97e242145af7f28067b42132f31b31ac"
+  },
+  {
+    "source": "reports/ViT_CIFAR10_FullFT_LoRA_对比实验结果报告.docx",
+    "destination": "reports/ViT_CIFAR10_FullFT_LoRA_对比实验结果报告.docx",
+    "sha256": "b11717a828913147b6bbe7fae017dd19a6c5818ad9c73812087506e893dcf664"
+  },
+  {
+    "source": "reports/ViT_CIFAR10_微调实验结果总结.docx",
+    "destination": "reports/ViT_CIFAR10_微调实验结果总结.docx",
+    "sha256": "37d7577d27a2f184c907c486a095e6e09c9343697bbb26af23d37c8652b8c097"
+  }
+]

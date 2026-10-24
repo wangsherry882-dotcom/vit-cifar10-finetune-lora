@@ -1,0 +1,13 @@
+Method: LoRA Q+V
+LoRA rank r: 8
+LoRA alpha: 16.0
+LoRA dropout: 0.1
+Learning rate: 0.0001
+Total parameters: 86101258
+Trainable parameters: 302602
+Trainable ratio: 0.351449%
+Best Validation Accuracy: 97.34%
+Test Loss: 0.0833
+Test Accuracy: 97.47%
+Training time seconds: 539.62
+Peak GPU memory MB: 4053.06

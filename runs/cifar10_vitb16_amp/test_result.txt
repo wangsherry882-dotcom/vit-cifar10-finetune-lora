@@ -1,0 +1,3 @@
+Best Validation Accuracy: 97.44%
+Test Loss: 0.1011
+Test Accuracy: 97.40%

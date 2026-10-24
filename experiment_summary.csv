@@ -1,0 +1,5 @@
+run,best_val_acc_pct,best_epoch,test_acc_pct,source
+cifar10_vitb16_amp,97.44,8,97.4,runs/cifar10_vitb16_amp/test_result.txt
+cifar10_fullft_timing,97.48,6,96.83,runs/cifar10_fullft_timing/test_result.txt
+cifar10_lora_r8,96.94,8,96.85,runs/cifar10_lora_r8/test_result.txt
+cifar10_lora_r8_lr1e4,97.34,7,97.47,runs/cifar10_lora_r8_lr1e4/test_result.txt
